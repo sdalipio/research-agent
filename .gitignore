@@ -1,0 +1,4 @@
+# Per-folder .gitignore files live in research-agent-api/ and research-agent-frontend/
+# OS / editor cruft
+.DS_Store
+Thumbs.db
